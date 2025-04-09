@@ -8,8 +8,9 @@ class SolutionTests(unittest.TestCase):
     def test1(self):
         sut = Solution()
         input = [[2,4],[1,3],[2,4],[1,3]]
+        graph = self.build_graph(input)
 
-    def build_graph(adj_list: List[List[int]]) -> Optional[Node]:
+    def build_graph(adj_list: List[List[int]]) -> Optional[Solution.Node]:
         if not adj_list:
             return None
 
@@ -17,7 +18,7 @@ class SolutionTests(unittest.TestCase):
 
         # First create all nodes
         for i in range(len(adj_list)):
-            nodes[i + 1] = Node(i + 1)
+            nodes[i + 1] = Solution.Node(i + 1)
 
         # Then assign neighbors
         for i, neighbors in enumerate(adj_list):
