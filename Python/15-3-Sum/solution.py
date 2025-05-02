@@ -31,7 +31,7 @@ class Solution:
         
     #     return unique_list
 
-     def threeSum(self, nums: List[int]) -> List[List[int]]:
+    def threeSum(self, nums: List[int]) -> List[List[int]]:
         res = []
         nums.sort()
 
@@ -55,7 +55,7 @@ class Solution:
                 else: # if threesum < 0
                     l += 1
 
-        return res    
+        return res   
 
     
     # def exist_list(self, list: List[int], lists: List[List[int]]) -> bool:
