@@ -9,18 +9,19 @@ class ListNode:
 
 class Solution:
     
+    # solved using Floyd's cycle detection (tortoise and hare)
     def hasCycle(self, head: Optional[ListNode]) -> bool:
-        
-        # 2P, a fast and a "slow" (it would be normal rather than "slow") pointer
-        fast = head
-        slow = head
+        if head is None:
+            return False
 
-        while fast is not None:
-            if fast == slow:
-                return True
+        slow = head
+        fast = head
+
+        while fast.next is not None and fast.next.next is not None:
             slow = slow.next
             fast = fast.next.next
-                
+
+            if slow == fast:
+                return True
+            
         return False
-    
-    # [-21,10,17,8,4,26,5,35,33,-7,-16,27,-12,6,29,-12,5,9,20,14,14,2,13,-24,21,23,-21,5]
