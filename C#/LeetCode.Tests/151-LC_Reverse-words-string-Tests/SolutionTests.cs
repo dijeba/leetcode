@@ -34,18 +34,18 @@ public class SolutionReverseWordsStringTests
         Assert.Equal(expectedResult, output);
     }
 
-    // [Fact]
-    // public void ReverseWordString_3()
-    // {
-    //     // Arrange
-    //     var s = "  hello world  ";
-    //     var expectedResult = "world hello";
+    [Fact]
+    public void ReverseWordString_3()
+    {
+        // Arrange
+        var s = "  hello world  ";
+        var expectedResult = "world hello";
 
-    //     // Act
-    //     var solution = new Solution();
-    //     var output = solution.ReverseWords(s);
+        // Act
+        var solution = new Solution();
+        var output = solution.ReverseWords(s);
 
-    //     // Assert
-    //     Assert.Equal(expectedResult, output);
-    // }
+        // Assert
+        Assert.Equal(expectedResult, output);
+    }
 }
